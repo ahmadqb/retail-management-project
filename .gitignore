@@ -3,3 +3,5 @@ out/
 *.dat
 .idea/
 .vscode/
+db.properties
+target/
